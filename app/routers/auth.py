@@ -15,7 +15,7 @@ class LoginRequest(BaseModel):
 def login(login_data: LoginRequest = Body(...)):
     """
     Authenticate user and return JWT token.
-    Hardcoded credentials: username='admin', password='secret'
+    Hardcoded credentials: username='root', password='12345'
     """
     username = login_data.username
     password = login_data.password

@@ -30,7 +30,7 @@ class JWTMiddleware(BaseHTTPMiddleware):
             return response
         
         authorization = request.headers.get("Authorization")
-        if not authorization or not authorization.startswith("Bearer "):
+        if not authorization or not authorization.startswith("Bearer"):
             raise HTTPException(status_code=401, detail="Not authenticated")
         
         token = authorization.split(" ")[1]
